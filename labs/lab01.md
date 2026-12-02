@@ -100,7 +100,7 @@ Lecture 1 slide on the lifecycle, lecture 2 on configuration — both apply here
 
 </details>
 
-### 1.3 — `GET /health` returns a small JSON + HTTP 200
+### 1.3 — `GET /health` returns a small JSON + HTTP 200 
 
 `YOUR TASK`: write a second handler that returns `{status, timestamp, uptime_seconds}` and status code **200**. This will be your Kubernetes liveness/readiness target in Lab 9 — keep it cheap (no DB calls, no external HTTP).
 
